@@ -40,6 +40,7 @@ document.onkeydown = function (event) {
         if (Math.abs(x_pixels - obj.offsetLeft) < 30 && Math.abs(y_pixels - obj.offsetTop) < 30){
             stage.classList.add("open-" + obj.id);
             obj.classList.add("big")
+            new Audio("drawer_sfx.mp3").play();
         }else{
             stage.classList.remove("open-" + obj.id);
             obj.classList.remove("big")
