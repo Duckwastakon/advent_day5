@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    background-color: #30b6eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.desk {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border: 4px solid #a86949;
+    background-color: #94634a;
+    z-index: 1;
+    border-radius: 8px;
+}
+
+.stage {
+    position: relative;
+    width: 50vw;
+    height: 60vh;
+}
+
+.drawer {
+    position: absolute;
+    box-sizing: border-box;
+    width: 30%;
+    height: 50%;
+    border: #774b35;
+    background-color: #94634a;
+    z-index: 0;
+    border-radius: 8px;
+}
+
+.magnifying-glass {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100px;
+    aspect-ratio: 1/1;
+    background-color: #00b7ff42;
+    border-radius: 50%;
+    border: 10px solid #0a181e;
+    box-sizing: border-box;
+    box-shadow: inset 0 0 15px #000000c8;
+    z-index: 2;
+}
+
+.magnifying-glass::after {
+    content: "";
+    position: absolute;
+    top: 83%;
+    left: 80%;
+    width: 12px;
+    height: 75%;
+    background-color: #000000;
+    border-radius: 8px;
+    transform: rotate(-45deg);
+    transform-origin: top center;
+}
+
+.object {
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    background-image: url(pixil-frame-0.png);
+    background-size: 50%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#obj2 {
+    top: 5%;
+    left: 60%;
+}
+
+#obj3 {
+    top: 20%;
+    left: 25%;
+}
+
+#obj4 {
+    top: 50%;
+    left: 85%;
+}
+
+#obj5 {
+    top: 60%;
+    left: 5%;
+}
+
+#obj1 {
+    top: 65%;
+    left: 60%;
+}
